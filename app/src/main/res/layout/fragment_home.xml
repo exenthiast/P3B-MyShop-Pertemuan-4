@@ -8,7 +8,14 @@
     android:gravity="center"
     tools:context=".HomeFragment">
 
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/outline_assistant_device_24"
+        />
+
     <TextView
+        android:id="@+id/txt_product"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Samsung Galaxy S24"
